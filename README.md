@@ -52,6 +52,8 @@ You can create custom system prompts for specialized chat interactions:
 1. **Add custom modes**: Create `.md` files in `.github/chatmodes/`
 2. **Use default modes**: Stick with GitHub Copilot's built-in chat modes
 
+---
+
 #### Example: Planning Mode
 
 This repository includes a planning mode that uses Mastra's documentation MCP server. See `.github/chatmodes/Custom.chatmode.md` for the implementation.
@@ -61,6 +63,8 @@ The planning mode helps with:
 - Identifying dependencies and sequencing
 - Setting timelines and milestones
 - Risk assessment and mitigation strategies
+
+---
 
 ## 📁 Project Structure
 
@@ -97,4 +101,4 @@ This project is open source. Feel free to use, modify, and distribute as needed.
 
 - [Use MCP servers in VS Code](https://code.visualstudio.com/docs/copilot/chat/mcp-servers)
 - [MCP Servers for agent mode](https://code.visualstudio.com/mcp)
-- [Chat Modes in VS Code] (https://code.visualstudio.com/docs/copilot/chat/chat-modes)
+- [Chat Modes in VS Code](https://code.visualstudio.com/docs/copilot/chat/chat-modes)
